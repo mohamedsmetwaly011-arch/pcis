@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PCIS</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f2a43">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="PCIS">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+  html,body{margin:0;height:100%;background:#0f2a43;color:#fff;font-family:Tahoma,"Segoe UI",sans-serif}
+  body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center}
+  img{width:120px;height:120px;border-radius:26px}
+  a{color:#f2b705}
+</style>
+</head>
+<body>
+<img src="icon-192.png" alt="PCIS">
+<div id="s">جاري الفتح…</div>
+<script>
+  // الصق هنا رابط تطبيق الويب (اللي بينتهي بـ /exec) بين علامتي التنصيص
+  var APP_URL = "https://script.google.com/macros/s/AKfycbx8770pYGVySYnZrkoC1kWxXyt_cLiwSWum2TjqS1sfSAcxkG3Xy1zhpCJ7TaxZiAYiaQ/exec";
+  if (/^https:\/\//.test(APP_URL)) {
+    location.replace(APP_URL);
+  } else {
+    document.getElementById("s").textContent = "لسه مفيش رابط. افتح الملف index.html وحط رابط التطبيق في APP_URL";
+  }
+</script>
+<noscript><a href="#">فعّل جافاسكربت</a></noscript>
+</body>
+</html>
